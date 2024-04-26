@@ -4,4 +4,19 @@ Before diving into the details of the architecture here is a quick overview of t
 
 If not already clear from the drawing the general gist of it is the following. In the `domain` module a few different schedulers are defined. These schedulers call the the `github-adapter` through a caching layer and then export that data to `prometheus-exporter`. Both of these interactions between modules are managed through dependency injections allowing easy swapping of implementations. Additionally this is also true for the scheduling system.
 
-![image](https://github.com/github-insights/github-metrics/assets/57358338/39585323-3ad1-41a8-a979-63061c67092d)
+<p align="center">
+    <img src="https://github.com/github-insights/github-metrics/assets/57358338/627b6f87-393a-471c-99fc-aecf75a1101d">
+    <em>Img 1</em>
+</p>
+
+# Scheduling System
+
+As of this moment the scheduling is done through springs `@Scheduled` annotation. The `Scheduled...UseCase` classes are the ones that have the annotations and thus take care of scheduling. But aside from scheduling they also have the job of mapping the data to the use case specific format.
+
+<p align="center">
+    <img src="https://github.com/github-insights/github-metrics/assets/57358338/60edeee2-9fee-46a3-b4c1-1bdc47e73b7a">
+<em>Img 2</em>
+</p>
+
+# Caching
+

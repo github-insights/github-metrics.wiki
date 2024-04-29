@@ -11,7 +11,7 @@ If not already clear from the drawing the general gist of it is the following. I
 
 # Scheduling System
 
-As of this moment the scheduling is done through springs `@Scheduled` annotation. The `Scheduled...UseCase` classes are the ones that have the annotations and thus take care of scheduling. But aside from scheduling they also have the job of mapping the data to the use case specific format.
+As of this moment the scheduling is done through implementing [SchedulingConfigurer](https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/scheduling/annotation/SchedulingConfigurer.html). The `Scheduled...UseCase` classes are the ones that have the annotations and thus take care of scheduling. But aside from scheduling they also have the job of mapping the data to the use case specific format. The schedule time is configured via environment variables.
 
 <p align="center">
     <img src="https://github.com/github-insights/github-metrics/assets/57358338/60edeee2-9fee-46a3-b4c1-1bdc47e73b7a">

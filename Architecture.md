@@ -1,3 +1,7 @@
+# General
+
+We are using the Hexagonal arhitecture pattern but with a slight twist "screaming" which takes the concepts of hexagonal but flips the organization a little to make it more clear from the top level what each module is responsible for/does.
+
 # Overview
 
 Before diving into the details of the architecture here is a quick overview of the current architecture. This drawing omits some details of the actual architecture but is still correct for the most part. 

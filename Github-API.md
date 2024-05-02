@@ -14,3 +14,5 @@ iss -> the installation id of the application
 exp -> The expiration time of the JWT, after which it can't be used to request an installation token. The time must be no more than 10 minutes into the future.
 
 iat -> The time that the JWT was created. To protect against clock drift, we recommend that you set this 60 seconds in the past and ensure that your server's date and time is set accurately (for example, by using the Network Time Protocol). 
+
+this request then returns a app installation token which we can use to authenticate all future requests.

@@ -8,6 +8,7 @@ Github supplies an RSA private key which needs to be used to sign a JWT with the
   "exp": 1714639080,
   "iat": 1714638420
 }``
+
 ``iss -> the installation id of the application
 
 exp -> The expiration time of the JWT, after which it can't be used to request an installation token. The time must be no more than 10 minutes into the future.

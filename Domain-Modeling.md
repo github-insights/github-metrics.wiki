@@ -13,9 +13,10 @@ Since there are a lot of transformations happening from the github api to our in
 
 ### Grouping
 ```java
-"completed", "success"                                                                -> WorkflowRun.RunStatus.DONE;
-"action_required", "cancelled", "failure", "neutral", "skipped", "stale", "timed_out" -> WorkflowRun.RunStatus.FAILED;
-"in_progress", "queued", "requested", "waiting", "pending"                            -> WorkflowRun.RunStatus.PENDING;
+"completed", "success"                                                                -> WorkflowRunStatus.DONE;
+"action_required", "cancelled", "failure", "neutral", "skipped", "stale", "timed_out" -> WorkflowRunStatus.FAILED;
+"in_progress"                                                                         -> WorkflowRunStatus.IN_PROGRESS;
+"queued", "requested", "waiting", "pending"                                           -> WorkflowRunStatus.PENDING;
 ```
 
 # Jobs
@@ -24,9 +25,9 @@ Since there are a lot of transformations happening from the github api to our in
 
 ### Grouping
 ```java
-"requested", "queued", "pending" -> Job.JobStatus.PENDING;
-"in_progress"                    -> Job.JobStatus.IN_PROGRESS;
-"completed"                      -> Job.JobStatus.DONE;
+"requested", "queued", "pending" -> JobStatus.PENDING;
+"in_progress"                    -> JobStatus.IN_PROGRESS;
+"completed"                      -> JobStatus.DONE;
 ```
 
 ## Conclusion

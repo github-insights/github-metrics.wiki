@@ -36,5 +36,6 @@ Since there are a lot of transformations happening from the github api to our in
 ```java
 "success"                                              -> Job.JobConclusion.SUCCESS;
 "neutral", "skipped", "null"                           -> Job.JobConclusion.NEUTRAL;
+"action_required"                                      -> Job.JobConclusion.ACTION_REQUIRED;
 "failure", "cancelled", "timed_out", "action_required" -> Job.JobConclusion.FAILURE;
 ```

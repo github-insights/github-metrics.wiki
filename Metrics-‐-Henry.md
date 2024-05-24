@@ -10,7 +10,7 @@
 ||||
 | **Jobs** | workflow_run_jobs | status {DONE, PENDING, IN_PROGRESS}  conclusion {SUCCESS, FAILURE, ACTION_REQUIRED, NEUTRAL} | For all Workflow runs of the last day retrieve all jobs and a count of every status/conclusion. |
 ||||
-| **Pull Requests** | pull_requests_count_of_last_<X>_days     X{1, 2, 7, 28, 365} | state {OPEN, CLOSED, MERGED} | For pull requests of the last <X> days a count of each state | 
-| | pull_request_throughput_of_last_<X>_days    X{7,14,28,365} | | Merged Pull Requests per day over the period X |
+| **Pull Requests** | pull_requests_count_of_last_{X}_days X{1, 2, 7, 28, 365} | state {OPEN, CLOSED, MERGED} | For pull requests of the last <X> days a count of each state | 
+| | pull_request_throughput_of_last_{X}_days X{7,14,28,365} | | Merged Pull Requests per day over the period X |
 ||||
 | **Self Hosted Runners** | self_hosted_runners | os {MAC_OS, LINUX, WINDOWS} status {OFFLINE, IDLE, BUSY}|  for all selfhosted runners of the org/repos a count of their Operating System and Status |

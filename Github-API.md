@@ -18,3 +18,5 @@ iat -> The time that the JWT was created. To protect against clock drift, we rec
 this request then returns a app installation token which we can use to authenticate all future requests.
 
 Click [here](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-json-web-token-jwt-for-a-github-app) for full documentation of this process
+
+# Rate Limiting

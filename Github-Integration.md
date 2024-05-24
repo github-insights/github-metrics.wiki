@@ -1,4 +1,4 @@
-# Authorization
+# Authorization - Henry
 Authorization is done via a Github App which authorizes access to repositories on the organization that it is installed on.
 
 Github supplies an RSA private key which needs to be used to sign a JWT with the details
@@ -19,4 +19,4 @@ this request then returns a app installation token which we can use to authentic
 
 Click [here](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-json-web-token-jwt-for-a-github-app) for full documentation of this process
 
-# Rate Limiting
+# Rate Limiting - Thomas

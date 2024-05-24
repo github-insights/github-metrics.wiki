@@ -1,7 +1,7 @@
-# Use
+# Use - Henry
 
-# Grafana
+# Grafana - Henry
 
-# Creating your own Image
+# Creating your own Image - Timothy
 
-# Deployment Example
+# Deployment Example - Timothy

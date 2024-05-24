@@ -1,6 +1,6 @@
-# Use - Henry
+# Use - Heinrich
 
-# Grafana - Henry
+# Grafana - Heinrich
 
 # Creating your own Image - Timothy
 

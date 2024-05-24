@@ -25,3 +25,9 @@ As of this moment the scheduling is done through implementing [SchedulingConfigu
 # Caching
 
 Caching is done very simply through the `@Cachable` annotation of spring. This annotation is inserted on the implementation of the different providers (marked green in the images) and then caches the return of the function call under the specified key. The caching was initially implemented to avoid fetching the list of repositories too often but then ended up coming in handy for other things as well. When fetching jobs for example the workflow runs also need to be fetched, but since the workflow runs might have just been fetched that call is cached and will not cause an actual re-fetch, but we use the annotation @CacheEvict on the actual workflowRunsUseCase so that that it always grabs a fresh and accurate request.
+
+# Domain
+# Prometheus Exporter
+# Github Adapter
+
+

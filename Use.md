@@ -1,4 +1,6 @@
-# Installation
+# Use
+
+# Grafana
 
 # Creating your own Image
 

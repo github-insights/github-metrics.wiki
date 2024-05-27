@@ -3,7 +3,7 @@ There are a few ways to use this service. but for all of them you will need to a
 
 ![image](https://github.com/github-insights/github-metrics/assets/89661092/79e56315-b95b-41d3-a3c6-2a4ca410a224)
 
-The required environment variables can be found at [.env-template](.env-template)
+The required environment variables can be found at [.env-template](../.env-template)
 | ENV Variable | Value |
 | ------------ | ----- |
 | APP_GITHUB_APPLICATION_ID | 882159|

@@ -17,10 +17,11 @@ iat -> The time that the JWT was created. To protect against clock drift, we rec
 
 this request then returns an app installation token which we can use to authenticate all future requests.
 
+Click [here](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-json-web-token-jwt-for-a-github-app) for full documentation of this process
+
 When adding the GH App to your organization you can select which repositories it has access to or simply all repositories in the organization. The service does a request to see which repositories it has access to and then only the metrics relative to those repositories are exported.
+
 ![image](https://github.com/github-insights/github-metrics/assets/89661092/79e56315-b95b-41d3-a3c6-2a4ca410a224)
 
-
-Click [here](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-json-web-token-jwt-for-a-github-app) for full documentation of this process
 
 # Rate Limiting - Thomas

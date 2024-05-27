@@ -1,4 +1,4 @@
-# Use - Heinrich
+# Use
 There are a few ways to use this service. but for all of them you will need to authorize the service to your Github organization. to do so there is a [Github application](https://github.com/apps/authapp-github-metrics). Add this to your organization and select which repositories it has access to or simply all repositories in the organization. The service will make a request to see which repositories it has access to and then only the metrics relative to those repositories are exported.
 
 ![image](https://github.com/github-insights/github-metrics/assets/89661092/79e56315-b95b-41d3-a3c6-2a4ca410a224)

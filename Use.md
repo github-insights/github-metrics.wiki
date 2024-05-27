@@ -6,9 +6,7 @@ There are a few ways to use this service. but for all of them you will need to a
 The required environment variables can be found at [.env-template](.env-template)
 APP_GITHUB_APPLICATION_ID => 882159
 APP_GITHUB_APPLICATION_INSTALL_ID => the installation id of the app in your organization
-
 (can be found in the URL when you configure the app)
-
 ![image](https://github.com/github-insights/github-metrics/assets/89661092/adb27fd7-4e70-4008-a5de-650dddcc0f54)
 
 APP_GITHUB_APPLICATION_PEM => the RSA private key supplied by the GH app
